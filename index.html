@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Portfolio</title>
+</head>
+<body>
+    <!-- Header: Используем семантический тег <header> для верхней части страницы, 
+         которая содержит навигацию и основную информацию о владельце портфолио -->
+    <header>
+        <!-- Navigation: Тег <nav> семантически обозначает блок навигации по сайту -->
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#case-studies">Case Studies</a></li>
+                <li><a href="#testimonials">Testimonials</a></li>
+                <li><a href="#recent-work">Recent work</a></li>
+                <li><a href="#get-in-touch">Get In Touch</a></li>
+            </ul>
+            <!-- Social media links: Используем список для семантической группировки ссылок на социальные сети -->
+            <ul>
+                <li><a href="#" aria-label="LinkedIn">LinkedIn</a></li>
+                <li><a href="#" aria-label="Behance">Behance</a></li>
+                <li><a href="#" aria-label="Twitter">Twitter</a></li>
+            </ul>
+        </nav>
+
+        <!-- Hero section: Основной блок с представлением владельца портфолио -->
+        <section>
+            <!-- Используем <h1> для главного заголовка страницы - это важно для SEO и доступности -->
+            <h1>Your Name Here</h1>
+            <!-- <p> для описательного текста -->
+            <p>Intro text: Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+            <!-- <button> для призыва к действию -->
+            <button type="button">Let's get started</button>
+        </section>
+
+        <!-- Photo: Используем <figure> для семантической группировки изображения с подписью (если нужно) -->
+        <figure>
+            <img src="image.png" alt="Portfolio owner photo">
+        </figure>
+
+        <!-- Client logos section: Секция с логотипами клиентов -->
+        <section>
+            <p>Worked with</p>
+            <!-- Используем список для семантической группировки логотипов -->
+            <ul>
+                <li><img src="logo1.svg" alt="ClickUp logo"></li>
+                <li><img src="logo2.svg" alt="Dropbox logo"></li>
+                <li><img src="logo3.svg" alt="Company logo"></li>
+                <li><img src="logo4.svg" alt="Elastic logo"></li>
+                <li><img src="logo5.svg" alt="Company logo"></li>
+            </ul>
+        </section>
+    </header>
+
+    <!-- Main: Тег <main> обозначает основное содержимое страницы, исключая header и footer -->
+    <main>
+        <!-- Case Studies section: Используем <section> для логического разделения контента -->
+        <section id="case-studies">
+            <!-- <h2> для заголовка секции - соблюдаем иерархию заголовков -->
+            <h2>Case Studies</h2>
+            <p>Solving user & business problems since last 15+ years. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+
+            <!-- Article: Используем <article> для каждого независимого блока контента (кейса) -->
+            <article>
+                <figure>
+                    <img src="image2.jpg" alt="Work project image">
+                </figure>
+                <div>
+                    <span>Fintech</span>
+                    <h3>Work name here</h3>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. sed do eiusmod tempor incididunt ut labore et dolore magna.</p>
+                    <button type="button">View case study</button>
+                </div>
+            </article>
+
+            <article>
+                <figure>
+                    <img src="image1.jpg" alt="Work project image">
+                </figure>
+                <div>
+                    <span>EdTech</span>
+                    <h3>Work name here</h3>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. sed do eiusmod tempor incididunt ut labore et dolore magna.</p>
+                    <button type="button">View case study</button>
+                </div>
+            </article>
+
+            <article>
+                <div>
+                    <span>Pharma</span>
+                    <h3>Work name here</h3>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. sed do eiusmod tempor incididunt ut labore et dolore magna.</p>
+                    <button type="button">View case study</button>
+                </div>
+                <figure>
+                    <img src="image3.jpg" alt="Work project image">
+                </figure>
+            </article>
+        </section>
+
+        <!-- Testimonials section: Секция с отзывами клиентов -->
+        <section id="testimonials">
+            <h2>Testimonials</h2>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+
+            <!-- Используем <blockquote> для цитат/отзывов - это семантически правильный тег для цитат -->
+            <article>
+                <blockquote>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+                    <footer>
+                        <img src="client1.jpg" alt="Client photo">
+                        <cite>Client Name</cite>
+                    </footer>
+                </blockquote>
+            </article>
+
+            <article>
+                <blockquote>
+                    <p>Consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+                    <footer>
+                        <img src="client2.jpg" alt="Client photo">
+                        <cite>Client Name</cite>
+                    </footer>
+                </blockquote>
+            </article>
+
+            <article>
+                <blockquote>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+                    <footer>
+                        <img src="client3.jpg" alt="Client photo">
+                        <cite>Client Name</cite>
+                    </footer>
+                </blockquote>
+            </article>
+
+            <article>
+                <blockquote>
+                    <p>Consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+                    <footer>
+                        <img src="client4.jpg" alt="Client photo">
+                        <cite>Client Name</cite>
+                    </footer>
+                </blockquote>
+            </article>
+        </section>
+
+        <!-- Recent Work section: Секция с недавними работами -->
+        <section id="recent-work">
+            <h2>Recent Work</h2>
+            <p>Solving user & business problems since last 15+ years. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+
+            <!-- Navigation controls для карусели работ -->
+            <nav aria-label="Recent work navigation">
+                <button type="button" aria-label="Previous work">←</button>
+                <button type="button" aria-label="Next work">→</button>
+            </nav>
+
+            <article>
+                <figure>
+                    <img src="image9.jpg" alt="Recent work project">
+                </figure>
+                <h3>Work name here</h3>
+                <p>Labore et dolore magna aliqua. sed do eiusmod tempor incididunt ut labore et dolore magna.</p>
+                <button type="button">Know more</button>
+            </article>
+
+            <article>
+                <figure>
+                    <img src="image8.jpg" alt="Recent work project">
+                </figure>
+                <h3>Work name here</h3>
+                <p>Rempor incididunt ut labore et dolore magna aliqua. sed do eiusmod tempor incididunt u</p>
+                <button type="button">Know more</button>
+            </article>
+        </section>
+
+        <!-- Get in Touch section: Секция контактной формы -->
+        <section id="get-in-touch">
+            <h2>Get In Touch</h2>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+
+            <!-- Form: Используем семантический тег <form> для контактной формы -->
+            <form action="#" method="post">
+                <!-- Fieldset можно использовать для группировки полей, но здесь используем простую структуру -->
+                <div>
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" placeholder="Enter email" required>
+                </div>
+
+                <div>
+                    <label for="mobile">Mobile</label>
+                    <input type="tel" id="mobile" name="mobile" placeholder="Enter mobile number" required>
+                </div>
+
+                <div>
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" placeholder="Enter your message" rows="5" required></textarea>
+                </div>
+
+                <!-- Submit button: Используем type="submit" для отправки формы -->
+                <button type="submit">Submit</button>
+            </form>
+        </section>
+    </main>
+
+    <!-- Footer: Используем семантический тег <footer> для нижней части страницы -->
+    <footer>
+        <p>Copyright text ❤️</p>
+    </footer>
+</body>
+</html>
